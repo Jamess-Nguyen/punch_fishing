@@ -1,0 +1,7 @@
+{
+  "name": "punch_fishing",
+  "scripts": {
+    "serve": "rojo serve",
+    "build": "rojo build -o punch_fishing.rbxl"
+  }
+}
